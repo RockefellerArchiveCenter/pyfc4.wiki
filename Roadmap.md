@@ -7,3 +7,5 @@ Rough roadmap for features
     * `COPY`
   * Resource Tree / Hierarchy
     * siblings? (already have children and parents)
+  * NonRDFSources (Binary)
+    * currently `.content` will be saved as binary data, but should also include ability to use file objects, parse URLs, etc.  Parsing URLs might be possible through the `Content-Location` header
