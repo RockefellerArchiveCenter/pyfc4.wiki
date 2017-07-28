@@ -16,7 +16,7 @@ Rough roadmap for features
   * NonRDFSources (Binary)
     * handle updates to binary content, will go through `.update` or `.save`
   * Updates in general
-    * If RDF, consider `PUT` vs `UPDATE` (see notes)
+    * If RDF, consider `PUT` vs `PATCH` (see notes)
 
 ## Export and Import
 
