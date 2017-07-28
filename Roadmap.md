@@ -14,8 +14,9 @@ Rough roadmap for features
   * Resource Tree / Hierarchy
     * siblings? (already have children and parents)
   * NonRDFSources (Binary)
-    * currently `.data` will be saved as binary data, but should also include ability to use file objects, parse URLs, etc.  Parsing URLs might be possible through the `Content-Location` header
     * handle updates to binary content, will go through `.update` or `.save`
+  * Updates in general
+    * If RDF, consider `PUT` vs `UPDATE` (see notes)
 
 ## Export and Import
 
