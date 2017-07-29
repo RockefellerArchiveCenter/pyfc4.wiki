@@ -23,6 +23,10 @@ Additionally, this wouldn't require getting back the updated RDF from the reposi
 
 This would seem to support `PUT` and not `PATCH`...
 
+**update**
+
+Successfully wrote new RDF once, received `204`.  But further attempts result in `409`, why is that?
+
 #### queue additions, removal, and modifications in some local format, then issue a `PATCH` `SparqlPatch` request
 
 This would leverage the SparqlPatch approach, and not overwrite anything in the repo that was untouched.  Wonder if this would be more performant by not modifying triples that Fedora would think it needs to act on?
