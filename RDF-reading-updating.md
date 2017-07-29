@@ -15,4 +15,10 @@ According to LDP and FC4 specs, looks like it's possible either through `PUT` or
 
 ## Possible Approaches
 
+### make changes to `foo.graph`, and submit changes with `PUT` or `PATCH` via `foo.update`
+
+With this approach, there would be no transactions until `.update` is fired, saving `HTTP` requests back and forth.  This seems ideal.
+
+This would seem to support `PUT` and not `PATCH`...
+
 
