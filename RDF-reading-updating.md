@@ -9,7 +9,7 @@ In [7]: foo.rdf.prefixes.fedora.hasParent
 Out[7]: rdflib.term.URIRef('http://fedora.info/definitions/v4/repository#hasParent')
 ```
 
-The question is, how to handle updates to a resource's triples with methods like `add_triple`, `remove_triple`, `set_triple`, etc.  Though these are strictly RDF related, still thinking of keeping these methods under the `Resource` class as they are fundamental to working with a resource.  Like the idea of getting a resource `foo`, and being able to say something like `foo.add_triple`, as opposed to `foo.rdf.add_triple`.  This also simplifies the need to create these methods under `foo.rdf`, which is just a [`Simplenamespace`](https://docs.python.org/3/library/types.html#types.SimpleNamespace) and is emptied during `create`, `refresh`, `delete`, and possibly other ways.
+The question is, how to handle updates to a resource's triples with methods like `add_triple`, `remove_triple`, `set_triple`, etc.  Though these are strictly RDF related, but still thinking of keeping these methods under the `Resource` class as they are fundamental to working with a resource.  Like the idea of getting a resource `foo`, and being able to say something like `foo.add_triple`, as opposed to `foo.rdf.add_triple`.  This also simplifies the need to create these methods under `foo.rdf`, which is just a [`Simplenamespace`](https://docs.python.org/3/library/types.html#types.SimpleNamespace) and is emptied during `create`, `refresh`, `delete`, and possibly other ways.
 
 According to LDP and FC4 specs, looks like it's possible either through `PUT` or `PATCH`, with `PUT` allowing for a total rewrite of all triples for a resource, and `PATCH` issuing a [SparqlPatch](https://www.w3.org/2001/sw/wiki/SparqlPatch) request.  
 
