@@ -19,6 +19,11 @@ According to LDP and FC4 specs, looks like it's possible either through `PUT` or
 
 With this approach, there would be no transactions until `.update` is fired, saving `HTTP` requests back and forth.  This seems ideal.
 
+Additionally, this wouldn't require getting back the updated RDF from the repository, as `foo.graph` would necessarily be the same.
+
 This would seem to support `PUT` and not `PATCH`...
 
+#### queue additions, removal, and modifications in some local format, then issue a `PATCH` `SparqlPatch` request
+
+This would leverage the SparqlPatch approach, and not overwrite anything in the repo that was untouched.  Wonder if this would be more performant by not modifying triples that Fedora would think it needs to act on?
 
